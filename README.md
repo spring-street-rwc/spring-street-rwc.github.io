@@ -2,7 +2,7 @@
 
 Source for [spring-street-rwc.github.io](https://spring-street-rwc.github.io/). A Hugo + [PaperMod](https://github.com/adityatelange/hugo-PaperMod) static site advocating for traffic calming on Spring Street between the Bay Road Complete Streets project and the surrounding residential network.
 
-The site supports light/dark mode — it follows the visitor's OS preference by default, with a toggle in the header to override.
+The site may support light/dark mode — it follows the visitor's OS preference by default, with a toggle in the header to override.
 
 ## Local development
 
